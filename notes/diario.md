@@ -332,3 +332,6 @@ Revisão da pirâmide: manter E2E só no caminho crítico.
 
 ## 2026-11-27
 Oráculo de teste: esperado vs obtido precisa ser observável.
+
+## 2026-11-28
+Seletores: preferir data-testid, role e label.
