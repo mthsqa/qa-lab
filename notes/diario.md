@@ -338,3 +338,6 @@ Seletores: preferir data-testid, role e label.
 
 ## 2026-11-29
 Flake: tratar causa (animação, rede, massa), não só retry.
+
+## 2026-12-01
+Smoke no PR; regressão maior em main/nightly.
