@@ -347,3 +347,6 @@ Bug report: passos, esperado, obtido e evidência.
 
 ## 2026-12-03
 Exploratório: charter, tempobox e o que ficou de fora.
+
+## 2026-12-04
+A11y rápido: teclado, foco visível e label no input.
