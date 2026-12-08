@@ -356,3 +356,6 @@ Massa de teste: descartável, idempotente e identificável.
 
 ## 2026-12-06
 Revisão da pirâmide: manter E2E só no caminho crítico.
+
+## 2026-12-08
+Seletores: preferir data-testid, role e label.
