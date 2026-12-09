@@ -359,3 +359,6 @@ Revisão da pirâmide: manter E2E só no caminho crítico.
 
 ## 2026-12-08
 Seletores: preferir data-testid, role e label.
+
+## 2026-12-08
+Seletores: preferir data-testid, role e label.
