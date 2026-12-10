@@ -362,3 +362,6 @@ Seletores: preferir data-testid, role e label.
 
 ## 2026-12-08
 Seletores: preferir data-testid, role e label.
+
+## 2026-12-10
+API: cobrir 401, 403, contrato e idempotência.
