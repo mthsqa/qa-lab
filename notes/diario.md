@@ -365,3 +365,6 @@ Seletores: preferir data-testid, role e label.
 
 ## 2026-12-10
 API: cobrir 401, 403, contrato e idempotência.
+
+## 2026-12-11
+Smoke no PR; regressão maior em main/nightly.
