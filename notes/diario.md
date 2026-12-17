@@ -386,3 +386,6 @@ Revisão da pirâmide: manter E2E só no caminho crítico.
 
 ## 2026-12-16
 Revisão da pirâmide: manter E2E só no caminho crítico.
+
+## 2026-12-17
+Oráculo de teste: esperado vs obtido precisa ser observável.
