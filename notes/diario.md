@@ -398,3 +398,6 @@ Flake: tratar causa (animação, rede, massa), não só retry.
 
 ## 2026-12-20
 API: cobrir 401, 403, contrato e idempotência.
+
+## 2026-12-21
+Smoke no PR; regressão maior em main/nightly.
