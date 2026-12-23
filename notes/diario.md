@@ -404,3 +404,6 @@ Smoke no PR; regressão maior em main/nightly.
 
 ## 2026-12-22
 Bug report: passos, esperado, obtido e evidência.
+
+## 2026-12-23
+Exploratório: charter, tempobox e o que ficou de fora.
