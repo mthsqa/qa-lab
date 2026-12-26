@@ -413,3 +413,6 @@ A11y rápido: teclado, foco visível e label no input.
 
 ## 2026-12-25
 Massa de teste: descartável, idempotente e identificável.
+
+## 2026-12-26
+Revisão da pirâmide: manter E2E só no caminho crítico.
