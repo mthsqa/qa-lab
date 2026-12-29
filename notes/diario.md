@@ -422,3 +422,6 @@ Oráculo de teste: esperado vs obtido precisa ser observável.
 
 ## 2026-12-28
 Seletores: preferir data-testid, role e label.
+
+## 2026-12-29
+Flake: tratar causa (animação, rede, massa), não só retry.
