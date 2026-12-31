@@ -425,3 +425,6 @@ Seletores: preferir data-testid, role e label.
 
 ## 2026-12-29
 Flake: tratar causa (animação, rede, massa), não só retry.
+
+## 2026-12-30
+API: cobrir 401, 403, contrato e idempotência.
