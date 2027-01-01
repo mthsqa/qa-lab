@@ -431,3 +431,6 @@ API: cobrir 401, 403, contrato e idempotência.
 
 ## 2026-12-31
 Smoke no PR; regressão maior em main/nightly.
+
+## 2027-01-01
+Oráculo de teste: esperado vs obtido precisa ser observável.
